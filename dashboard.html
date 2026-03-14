@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Sunny Tech Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="icon">🎓</span>
+            <span class="text">Sunny Tech Academy</span>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">My Courses</a></li>
+                <li><a href="#progress">Progress</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><button class="login-btn" onclick="logout()">Logout</button></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <div class="banner" id="home">
+        <div class="banner-content">
+            <h1>Welcome to Your Dashboard</h1>
+            <p>Track your progress and continue learning.</p>
+            <button class="cta-button">Continue Learning</button>
+        </div>
+    </div>
+    <div class="popular-courses" id="courses">
+        <h2>My Enrolled Courses</h2>
+        <div class="courses-grid">
+            <div class="course-card">
+                <h3>Web Development</h3>
+                <p>Progress: 75% complete</p>
+                <button class="enroll-btn">Continue</button>
+            </div>
+            <div class="course-card">
+                <h3>Data Science</h3>
+                <p>Progress: 50% complete</p>
+                <button class="enroll-btn">Continue</button>
+            </div>
+            <div class="course-card">
+                <h3>Mobile App Development</h3>
+                <p>Progress: 30% complete</p>
+                <button class="enroll-btn">Continue</button>
+            </div>
+        </div>
+    </div>
+    <div class="other-courses">
+        <h2>Recommended Courses</h2>
+        <div class="courses-grid">
+            <div class="course-card">
+                <h3>Cloud Computing</h3>
+                <p>Explore AWS, Azure, and Google Cloud platforms.</p>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+            <div class="course-card">
+                <h3>Cybersecurity</h3>
+                <p>Protect systems and networks from cyber threats.</p>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+            <div class="course-card">
+                <h3>AI & Machine Learning</h3>
+                <p>Dive into artificial intelligence and ML algorithms.</p>
+                <button class="enroll-btn">Enroll Now</button>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Sunny Tech Academy. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">LinkedIn</a>
+            </div>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>

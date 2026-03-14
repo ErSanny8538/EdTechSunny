@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanny Tech Academy - HTML Course</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="icon">🎓</span>
+            <span class="text">Sanny Tech Academy</span>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Notes</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Quiz ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">HTML Quiz</a></li>
+                        <li><a href="#">CSS Quiz</a></li>
+                        <li><a href="#">JS Quiz</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <button class="login-btn">Login</button>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <nav class="breadcrumb">
+        <a href="#">Web Development</a> > <span>HTML</span>
+    </nav>
+
+    <main class="main-content">
+        <div class="content-wrapper">
+            <div class="left-content">
+                <h1 class="page-title">HTML Course</h1>
+
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="video">Video Lecture</button>
+                    <button class="tab-btn" data-tab="notes">Notes</button>
+                    <button class="tab-btn" data-tab="interview">Interview Questions</button>
+                </div>
+
+                <div id="video" class="tab-content active">
+                    <div class="video-container">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/qz0aGYrrlhU" title="HTML Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div id="notes" class="tab-content">
+                    <div class="notes-card">
+                        <div class="download-icon">📄</div>
+                        <h3>Download HTML Notes (PDF)</h3>
+                        <p>Direct download link for HTML notes in PDF format.</p>
+                        <button class="download-btn">Download PDF</button>
+                    </div>
+                </div>
+
+                <div id="interview" class="tab-content">
+                    <div class="qa-section">
+                        <div class="question">
+                            <h3>Question 1: What is HTML?</h3>
+                            <p><strong>Answer:</strong> HTML (HyperText Markup Language) is the standard language for creating web pages.</p>
+                        </div>
+                        <div class="question">
+                            <h3>Question 2: What are the main parts of an HTML document?</h3>
+                            <p><strong>Answer:</strong> The main parts of an HTML document are the DOCTYPE declaration, html element, head element, and body element.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="sidebar">
+                <div class="sidebar-card">
+                    <h3>Practice Quiz</h3>
+                    <p>Test your knowledge with our interactive HTML quiz.</p>
+                    <button class="quiz-btn">Take Quiz</button>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3>Related Topics</h3>
+                    <div class="related-topics">
+                        <span class="topic-btn">HTML</span>
+                        <span class="topic-btn">CSS</span>
+                        <span class="topic-btn">JavaScript</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <span class="icon">🎓</span>
+            <span>Sanny Tech Academy</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
